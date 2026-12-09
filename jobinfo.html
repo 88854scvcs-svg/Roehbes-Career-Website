@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Job Information</title>
+        <link rel="stylesheet" type="text/css" href="style.css">
+    </head>
+
+    <body>
+        <header>
+            <nav>
+            <a href="index.html">Home |</a>
+            <a class="active">Job Information |</a>
+            <a href="compsci.html">Computer Science |</a>
+            <a href="workcited.html">Work Cited</a>
+            </nav>
+            <button id="dark-mode" class="dark-mode"onclick="toggledarkmode">
+                  🌙 Dark Mode  
+            </button>
+        </header>
+        <main>
+            <h1>Head Chef</h1>
+            
+            
+            <h3>Description:</h3>
+            <p>The Head chef is the top leader in the professional kitchen 
+            they are responsible for overseeing all culinary operations, menu creation,
+            staff management, and kitchen profitability</p>
+            
+            <h3>Average Salary:</h3>
+            <p>The average starting salary for a head chef is usually somewhere around $62470 a
+            year which is just about $30.03 an hour</p>
+            
+            <h3>Employers</h3>
+            <ul>
+                <li>Restaurants</li>
+                <li>Big Food Corporatins</li>
+                <li>Contracters</li>
+                <li>Breweries</li>
+            </ul>
+            
+            <h3>Related Careers</h3>
+            <ul>
+                <li><span class="job-title">Bakers </span>mix and cook ingredients to make baked goods such as bread and other pastries.</li>
+                <li><span class="job-title">Waiters and Waitresses </span>take peoples orders and take and serve them their food.</li>
+                <li><span class="job-title">Food Batchmakers </span>prep food by mixing and or setting up machines to mix or blend ingredients or food.</li>
+            </ul>
+            <h3>Detailed Information</h3>
+            <iframe src="https://www.onetonline.org/link/summary/35-1011.00"></iframe>
+            
+            
+        </main>
+        
+        <footer>
+            Copyright Roehbe Norwood 2026
+        </footer>
+        <script>
+      const btn = document.getElementById("dark-mode");
+
+      if (localStorage.getItem("dark-mode") === "true") {
+        document.body.classList.add("dark-mode");
+        btn.textContent = "☀️ Light Mode";
+      }
+    
+      btn.addEventListener("click", function () {
+        document.body.classList.toggle("dark-mode");
+        const isDark = document.body.classList.contains("dark-mode");
+        btn.textContent = isDark ? "☀️ Light Mode" : "🌙 Dark Mode";
+        localStorage.setItem("dark-mode", isDark);
+      });
+    </script>
+
+
+    </body>
+</html>
